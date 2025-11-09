@@ -1,0 +1,12 @@
+How to set an AWS monthly budget, from zero to any desired limit.
+
+Step-by-Step: Create AWS Monthly Budget
+Log in to your AWS Management Console.
+Go to the service AWS Billing and Cost Management Console
+
+Open Budgets
+In the left-hand menu, click “Budgets” → “Create budget”.
+
+Choose Budget Type
+Select “Cost budget” → click Next.
+
